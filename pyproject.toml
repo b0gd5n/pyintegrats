@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pyintegrats"
+version = "0.1.0"
+description = "Recurrent networks with binary cores (Integrats) and GPU computation of IIT 4.0 integrated information (φ_s and Φ) with PyTorch"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "GPL-3.0-or-later"
+license-files = ["LICENSE"]
+authors = [{ name = "Bohdan Karpenko" }]
+keywords = [
+    "integrated information theory", "IIT", "IIT 4.0", "phi", "consciousness",
+    "recurrent neural network", "pytorch", "gpu", "pyphi",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+]
+dependencies = [
+    "torch>=2.1",
+    "numpy>=1.23",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://github.com/b0gd5n/pyintegrats"
+Repository = "https://github.com/b0gd5n/pyintegrats"
+Issues = "https://github.com/b0gd5n/pyintegrats/issues"
+
+[tool.setuptools.packages.find]
+include = ["pyintegrats", "pyintegrats.*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-p no:logging"
